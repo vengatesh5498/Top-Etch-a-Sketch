@@ -1,21 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Etch-a-Sketch</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <p>Etch-a-Sketch</p>
-    <label for="grid-size">Choose a grid size between 4 and 100</label>
-    <input type="number" name="grid-size" id="grid-size" placeholder="Grid Size">
-    <label for="color-picker">Choose a color of your choice</label>
-    <input type="color" name="color-picker" id="color-picker" placeholder="Grid Size">
-    <button>Default Colour</button>
-    <button>Rainbow</button>
-    <button>Clear Screen</button>
-    <button>Eraser</button>
-</body>
-<script src="script.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+        <h1>Etch-a-Sketch</h1>
+        <div class="grid-selector">
+        <label for="grid-size">Choose a grid size between 4 and 100</label>
+        <input type="number" name="grid-size" id="grid-size" placeholder="Grid Size">
+        <label for="color-picker">Choose a color of your choice</label>
+        <input
+          type="color"
+          name="color-picker"
+          id="color-picker"
+          placeholder="Grid Size"
+        />
+    </div class="game-area">
+        <div id="canvas"></div>
+        <div class="side-buttons">
+            <button>Default Colour</button>
+            <button>Rainbow</button>
+            <button>Clear Screen</button>
+            <button>Eraser</button>
+        </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
 </html>
