@@ -10,22 +10,27 @@
     <div class="main-container">
         <h1>Etch-a-Sketch</h1>
         <div class="grid-selector">
-        <label for="grid-size">Choose a grid size between 4 and 100</label>
-        <input type="number" name="grid-size" id="grid-size" placeholder="Grid Size">
+        <label for="grid-size">Choose a grid size between 16 and 100</label>
+        <input
+        type="number"
+        name="grid-size"
+        id="grid-size"
+        min="16"
+        max="100"
+        step="1"
+        placeholder="16-100">
         <label for="color-picker">Choose a color of your choice</label>
         <input
           type="color"
           name="color-picker"
-          id="color-picker"
-          placeholder="Grid Size"
-        />
-    </div class="game-area">
+          id="color-picker">
+    </div>
         <div id="canvas"></div>
         <div class="side-buttons">
-            <button>Default Colour</button>
-            <button>Rainbow</button>
-            <button>Clear Screen</button>
-            <button>Eraser</button>
+            <button id="default-button">Default Button</button>
+            <button id="rainbow-button">Rainbow</button>
+            <button id="clear-screen">Clear Screen</button>
+            <button id="eraser">Eraser</button>
         </div>
     </div>
   </body>

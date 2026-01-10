@@ -25,8 +25,10 @@ body {
 .grid-selector {
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
+  padding: 20px;
+  font-size: 18px;
+  justify-content: space-around;
 }
 
 .side-buttons {
@@ -44,14 +46,15 @@ body {
   box-shadow: 20px 20px 60px #bebebe, -20px -20px 60px #ffffff;
   display: flex;
   flex-wrap: wrap;
+  align-content: flex-start;
 }
 
 button {
   position: relative;
-  font-size: 10px;
+  font-size: 13px;
   text-transform: uppercase;
   text-decoration: none;
-  padding: 1em 2.5em;
+  padding: 1em 1.5em;
   display: inline-block;
   cursor: pointer;
   border-radius: 6em;
@@ -61,4 +64,14 @@ button {
   font-weight: 500;
   color: black;
   background-color: white;
+}
+
+label{
+    font-size: 15px;
+    color: #222222;
+}
+
+/* To draw borders after creating the boxes with CSS */
+.square{
+    box-sizing: border-box;
 }
